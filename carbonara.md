@@ -1,3 +1,13 @@
 ## Spaghetti Carbonara
-**Prep Time:** 15 minutes
-**Ingredients:** pasta, eggs, bacon, parmesan cheese
+
+### Ingredients
+- pasta
+- eggs
+- bacon
+- parmesan cheese
+
+### Instructions
+1. Boil pasta
+2. Cook bacon
+3. Mix eggs + cheese
+4. Combine everything
